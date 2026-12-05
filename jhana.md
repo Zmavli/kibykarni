@@ -6,17 +6,15 @@ layout: default
 
 # Zmavli Caimle's Jhana Coaching
 
-{% marginnote "1" "Discounts are available for people 25 years old or younger, and people living in below average PPP per capita countries." %}
-
 {% newthought 'The jhanas are altered mental states' %} that one can access with sustained collectedness, and which do not require any psychoactive substances to access.  The experiences range from rapture, joy, contentment, to tranquility.
 
 Aside from feeling really good and interesting, engaging in jhana can improve sensory and emotional clarity, emotional processing (less rumination), and can reduce ['ugh fields'](https://www.lesswrong.com/posts/EFQ3F6kmt4WHXRqik/ugh-fields) or learned aversions and cravings, improve energy and alleviate avoidant attachment. I have personally experienced all of these things in my jhana practice.
 
 I coach people in how to access the jhanas with audio calls. It is not necessary to be a monastic or be very experienced in meditation to access the jhanas —   many of my clients report having experiences very similar to jhana in the past or in childhood without realizing. I was able to access first jhana in fewer than 10 hours of sitting on my own, without prior meditation experience.
 
-My teaching style is based on several short meditation sits in a two hour session with feedback after each one to facilitate iterative improvement. I structure my teaching such that it is possible for you to continue a meditation practice independently, if you so choose.
+My teaching style is based on several one-on-one short meditation sits in a two hour session with feedback after each one to facilitate iterative improvement. I structure my teaching such that it is possible for you to continue a meditation practice independently, if you so choose.
 
-Currently, I offer a 30 minute intro call for free. We can talk about whether my teaching or jhana meditation are a good fit for you. I do my calls over Discord or Signal. Book one here: [https://cal.com/zmavli-caimle-sx0lz6/intro](https://cal.com/zmavli-caimle-sx0lz6/intro)
+Currently, I offer a 20 minute intro call for free. We can talk about whether my teaching or jhana meditation are a good fit for you. I do my calls over Discord or Signal. Book one here: [https://cal.com/zmavli-caimle-sx0lz6/intro](https://cal.com/zmavli-caimle-sx0lz6/intro)
 
 You can also email me at zcaimle [a t] gmail [d o t] com, DM me on X/Twitter @zmavli, or on Discord at @zmavli. My service offerings are listed below.
 
@@ -48,26 +46,12 @@ Hans Ting, WhiteBox AI interpretability program graduate
 
 # Service offerings
 
-**Trial  |  one session (2 hours): USD 120**   
-I offer singular sessions if you want to find out how I teach, or if you have a very specific and small jhana-related goal in mind.
+{% marginnote "1" "I am currently opening slots for pay-what-you-can jhana tutoring for those who would like to sign up but cannot afford it. As of December 2026, there continue to be open slots." %}
 
-**Glimpse of jhana  |  five sessions (10 hours): USD 500**   
-My core offering is teaching you the basics of jhana meditation and helping you access first or second jhana for at least a few seconds. The vast majority of my clients are able to do so with 10 hours of coaching and meditation total. This is also around the same duration as my in-person workshops, which are 8 hours long.
+My core offering is teaching you the basics of jhana meditation in 5 sessions of 2 hours each, with the aim of helping you access first or second jhana for at least a few seconds. The price for this block of 5 sessions is USD 500. Sessions are prepaid. I accept payment with Wise bank transfer, PayPal, and cryptocurrency.
+
+The majority of my clients are able to do so with 10 hours of coaching and meditation total. This is also around the same duration as my in-person workshops, which are 8 hours long.
 
 One to two sessions a week is my scheduling recommendation. It is not necessary to meditate on your own or every day to see results — I personally do not have a daily meditation habit and only do so when I feel it is an auspicious time — though you may do so.
-
-**The four material jhanas  |  variable**  
-I can also teach you on a longer term with asynchronous chatting alongside synchronous calls to help you to access all of the four material jhanas, or to be able to achieve the jhanas more easily or deterministically. Given the many individual factors that go into this, you should book an intro call with me to discuss estimates of time and cost.
-
-# Terms and conditions
-
-Sessions are prepaid. I accept payment with Wise bank transfer, PayPal, and cryptocurrency.
-
-You may reschedule a session that is seven or more days away for free. Past that, you may reschedule a session that is three or more days away for 50% the session price. You cannot reschedule a session past that. No-shows will not be refunded. You can reschedule or cancel a session once per package for free.
-
-If I have to cancel a session, or if circumstances on my end cut off a session partway, I will give you another session for free.
-
-I do not offer a guarantee. Since jhana is internal, I cannot conclusively and definitively determine whether or not you did access them — though in my experience, there is typically an unmistakable phase change.
-
 
 
